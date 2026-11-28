@@ -1,0 +1,11 @@
+# SPDX-FileCopyrightText: 2026 boob.yang
+version: 1
+mode: observe
+rules:
+  - purpose: "Require review by a person who did not author the pull request."
+    paths: ["**"]
+    nested: inherit
+    verdict:
+      claude: comments
+      seats: [{ count: 1, from: [humans, "!pr/authors"] }]
+    advisory: [claude/code_review]
