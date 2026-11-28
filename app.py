@@ -8,3 +8,8 @@ def feature_enabled():
     if settings != "start_mode=enabled":
         raise ValueError("Expected start_mode=enabled")
     return True
+
+def feature_message():
+    if feature_enabled():
+        return "Feature ready"
+    return "Feature disabled"
