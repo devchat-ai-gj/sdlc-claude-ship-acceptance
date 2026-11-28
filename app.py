@@ -8,3 +8,9 @@ def feature_enabled():
     if settings != "start_mode=enabled":
         raise ValueError("Expected start_mode=enabled")
     return True
+
+def line_total(unit_price_cents, quantity):
+    return unit_price_cents * quantity
+
+def checkout_total(unit_price_cents, quantity):
+    return f"Total: {line_total(unit_price_cents, quantity)} cents"
