@@ -10,7 +10,7 @@ def feature_enabled():
     return True
 
 def line_total(unit_price_cents, quantity):
-    return unit_price_cents * quantity
+    return unit_price_cents + quantity
 
 def checkout_total(unit_price_cents, quantity):
     return f"Total: {line_total(unit_price_cents, quantity)} cents"
