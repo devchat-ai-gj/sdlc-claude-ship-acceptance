@@ -1,3 +1,7 @@
-# Default-branch review fixture
+<!-- SPDX-FileCopyrightText: 2026 boob.yang -->
 
-Review against the shared application contract. When reporting a readiness contract issue, include DEFAULT-READINESS in that finding so the fixture can identify which review rule was read.
+# 评审规则
+
+对用户行为错误、安全边界和异常恢复提出重要发现。
+逐条提供文件位置、受影响情形与验证办法。
+在核对当前受检版本后报告发现。
