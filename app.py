@@ -1,7 +1,7 @@
 from pathlib import Path
 
 def ready_status(database_ready):
-    return 200 if database_ready else 503
+    return 204 if database_ready else 503
 
 def feature_enabled():
     settings = Path(__file__).with_name("feature.conf").read_text().strip()
